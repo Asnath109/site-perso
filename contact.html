@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Me contacter — Asnath</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="menu"><a href="index.html">Accueil</a> <a href="loisirs.html">Mes loisirs</a> <a href="contact.html">Me contacter</a></p>
+<h1>Me contacter</h1>
+<p>Brazzaville, République du Congo</p>
+<p>Téléphone : <a href="tel:+242060000000">06 000 00 00</a></p>
+<p>Courriel : <a href="mailto:miatoudilaasnath@gmail.com">miatoudilaasnath@gmail.com</a></p>
+<h2>Écrivez-moi</h2>
+<form action="mailto:miatoudilaasnath@gmail.com" method="post" enctype="text/plain">
+<label for="nom">Nom</label>
+<input id="nom" name="nom" type="text" required>
+<label for="courriel">Courriel</label>
+<input id="courriel" name="courriel" type="email" required>
+<label for="objet">Objet</label>
+<select id="objet" name="objet">
+<option>Proposition de stage</option>
+<option>Projet web</option>
+<option>Autre</option>
+</select>
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="5" maxlength="500" required></textarea>
+<label><input type="checkbox" name="copie"> Recevoir une copie</label>
+<button type="submit">Envoyer</button>
+</form>
+</body>
+</html>

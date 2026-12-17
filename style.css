@@ -1,0 +1,132 @@
+/* style.css — feuille de style de mon site personnel */
+body {
+  background-color: #6B214F;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+h1 {
+  color: rgb(241, 99, 206);
+  font-size: 2.2em;
+}
+h2 {
+  color: #FFD166;
+  border-bottom: 3px solid #0EA5E9;
+  padding-bottom: 4px;
+  margin-top: 30px;
+}
+a {
+  color: #7DD3FC;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+hr {
+  border: none;
+  border-top: 1px solid #FFD166;
+}
+.centre {
+  text-align: center;
+}
+#photo-profil {
+  display: block;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 4px solid #0EA5E9;
+}
+.menu {
+  background-color: #0EA5E9;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.menu a {
+  color: white;
+  font-weight: bold;
+  margin: 0 15px;
+  text-decoration: none;
+}
+.menu a:hover {
+  color: #FFD166;
+  text-decoration: underline;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: white;
+  color: #222222;
+  margin-bottom: 20px;
+}
+caption {
+  font-weight: bold;
+  padding: 8px;
+  color: white;
+}
+th, td {
+  border: 1px solid #CCCCCC;
+  padding: 8px 12px;
+  text-align: left;
+}
+th {
+  background-color: #0EA5E9;
+  color: white;
+}
+tbody tr:nth-child(even) {
+  background-color: #E0F2FE;
+}
+form {
+  background-color: white;
+  color: #222222;
+  padding: 20px;
+  border-radius: 10px;
+}
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+}
+input, select, textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #AAAAAA;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 1em;
+}
+input[type="checkbox"] {
+  width: auto;
+}
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #0EA5E9;
+}
+button {
+  margin-top: 15px;
+  background-color: #6B214F;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #0EA5E9;
+}
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+  h1 {
+    font-size: 1.6em;
+  }
+  .menu a {
+    display: block;
+    margin: 6px 0;
+  }
+}
